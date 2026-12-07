@@ -27,5 +27,5 @@ EDPS 941: Intermediate Statistics: Experimental Methods · March 26, 2026
 
 ## Earlier teaching
 
-Graduate teaching assistant for statistical methods (EDPS 459) at UNL, for human nutrition and exercise physiology courses at UNL, and for personal fitness and sport and exercise science courses at the University of Central Florida.
+Graduate teaching assistant for statistical methods (EDPS 459) and for human nutrition and exercise physiology courses at UNL, and graduate teaching associate for personal fitness and sport and exercise science courses at the University of Central Florida.
 Details are in the [CV](cv/index.qmd#academic-professional-experience).
