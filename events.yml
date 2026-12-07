@@ -173,6 +173,7 @@ events:
   # event page goes stale after the date.
   - id: ai-engineer-omaha
     date: 2026-11-19
+    attended: true
     when: Thursday, November 19, 2026
     where: DevObsessed, Omaha, NE
     note: >-
@@ -209,6 +210,7 @@ events:
       AI Carpentry GenAI and Teaching Discussion, a Carpentries community
       discussion session, Thursday, November 19, 2026, 1pm Central, online.
     date: 2026-11-19
+    attended: false
     more:
       - id: carpentries-sessions
         label: Register here to join
