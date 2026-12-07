@@ -34,7 +34,10 @@ entry <- function(what, when = NULL, with = NULL, why = NULL, more = NULL) {
   when <- clean(when)
   with <- clean(with)
   why <- c(md(clean(why)), clean(more))
-  cat("**", md(what), "**", if (length(when)) paste0(" <span class='cv-when'>", md(when[1]), "</span>"), "  \n", sep = "")
+  # Title and date share one flex row (.cv-head): the date sits at the right
+  # when there is room and wraps under the title when there is not, instead
+  # of floating into the line below. The row is a block, so no hard break.
+  cat("[**", md(what), "**", if (length(when)) paste0(" [", md(when[1]), "]{.cv-when}"), "]{.cv-head}\n", sep = "")
   if (length(with)) cat(with[1], "\n", sep = "")
   if (length(why)) cat("\n", paste0("- ", why, collapse = "\n"), "\n", sep = "")
   cat("\n")
