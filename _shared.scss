@@ -141,6 +141,11 @@ body { background-color: transparent; }
 // own line on narrow screens. Replaced a float, which dropped dates into the
 // institution line below at phone widths.
 .cv-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; column-gap: 1rem; }
+// The title takes the room it needs up to a 20rem basis and wraps beside the
+// date; only when the row cannot fit both does the date move to its own line,
+// still right-aligned (margin-left: auto), so dates line up at every width.
+.cv-head > strong { flex: 1 1 20rem; }
+.cv-head > .cv-when { flex: none; margin-left: auto; }
 .cv-head + br { display: none; }
 .cv-when { font-weight: 400; opacity: .7; white-space: nowrap; }
 .bio-block { border-left: 4px solid $primary; padding: .75rem 1rem; background: rgba($primary, .08); }

@@ -247,8 +247,8 @@ projects:
       and designed it, its NOTICE file says "original concept and design", and
       three of its source files carry "Original concept by" in their headers.
       I contributed its data privacy guide and local setup
-      instructions. The arrangement runs both ways and only his side of it is
-      currently written down anywhere.
+      instructions. The arrangement runs both ways; until 2026-12-07 only his
+      side of it was written down anywhere.
       Worth stating properly rather than as "(with a Python/Streamlit port)",
       which says neither whose port it is nor that a lab picked the design up
       and shipped it. The second half is the part a reader would actually find
