@@ -252,13 +252,11 @@ projects:
       Worth stating properly rather than as "(with a Python/Streamlit port)",
       which says neither whose port it is nor that a lab picked the design up
       and shipped it. The second half is the part a reader would actually find
-      interesting.
+      interesting. Done 2026-12-07: the export repository's description now
+      credits the port this way, and _data/software_dev.json carries it.
     todo: >-
       Which project's data prompted it. The NSWERS warehouse work is the
       obvious guess and is only a guess.
-      Also: the published descriptions still say "(with a Python/Streamlit
-      port)". The site's copy comes from _data/software_dev.json, which is
-      generated, so that sentence has to change in the export repository.
 
   # ---- Earlier -----------------------------------------------------------
   - name: "Dissertation: Youth Sport Participation and Cognitive Development"

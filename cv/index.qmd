@@ -36,8 +36,10 @@ entry <- function(what, when = NULL, with = NULL, why = NULL, more = NULL) {
   why <- c(md(clean(why)), clean(more))
   # Title and date share one flex row (.cv-head): the date sits at the right
   # when there is room and wraps under the title when there is not, instead
-  # of floating into the line below. The row is a block, so no hard break.
-  cat("[**", md(what), "**", if (length(when)) paste0(" [", md(when[1]), "]{.cv-when}"), "]{.cv-head}\n", sep = "")
+  # of floating into the line below. The hard break after it keeps the next
+  # line apart where the site CSS does not apply (reader mode, the search
+  # excerpt, copy and paste); the stylesheet hides it, since the row is a block.
+  cat("[**", md(what), "**", if (length(when)) paste0(" [", md(when[1]), "]{.cv-when}"), "]{.cv-head}\\\n", sep = "")
   if (length(with)) cat(with[1], "\n", sep = "")
   if (length(why)) cat("\n", paste0("- ", why, collapse = "\n"), "\n", sep = "")
   cat("\n")
