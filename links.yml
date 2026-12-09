@@ -85,7 +85,7 @@ social:
   - id: x
     label: X
     url: https://x.com/AmeliaMiramonti
-    icon: twitter-x
+    icon: twitter
 
 projects:
   - id: recode-studio
