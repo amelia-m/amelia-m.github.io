@@ -88,7 +88,8 @@ website:
       - icon: bluesky
         href: https://bsky.app/profile/ameliamiramonti.bsky.social
         aria-label: Bluesky
-      - icon: twitter-x
+      # The old Twitter bird rather than the X logo (Amelia, 2026-12-09).
+      - icon: twitter
         href: https://x.com/AmeliaMiramonti
         aria-label: X
       # Points at the contact page rather than a mailto:, which put a live
