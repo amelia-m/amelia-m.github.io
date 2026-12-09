@@ -21,3 +21,16 @@ images/headshot-2.jpg
 # UNL directory QR codes, kept locally only: each encodes a vCard with a
 # university phone number and email (Amelia, 2026-11-20: "ignore them").
 /images/unl/
+
+# Never committed: this repository is public, and a cloud checkout has no
+# commit or push hooks to catch these (review of 2026-12-09).
+# Scratch and draft work, and personal notes (Amelia's rules: _scratch/,
+# *.local.md).
+_scratch/
+*.local.md
+# Local settings and credentials.
+.Renviron
+.Renviron.local
+.env
+.env.*
+.claude/settings.local.json
