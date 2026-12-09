@@ -13,7 +13,7 @@ source("R/site.R")
 work_areas()
 ```
 
-Prints each area with its projects and what is still missing from them.
+Prints each area with its projects. What is still missing from them is kept in the CV repository's open list, not in this public repository.
 Use it when a bio has to be written for one audience: it names the strands that audience will recognise, and the projects that back each strand up, so a claim about the range of the work is one the CV can support.
 Reading it also keeps the areas honest; one current project's subject fits none of the four, and it is listed under public policy only because of who the work is for.
 

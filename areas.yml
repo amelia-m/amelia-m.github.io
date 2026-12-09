@@ -21,8 +21,11 @@
 # rather than a sign the export is incomplete.
 #
 # This is deliberately incomplete and is being filled in backwards through the
-# older positions. `todo` marks what is known to be missing; an absent project
-# is not evidence it did not happen.
+# older positions. What is known to be missing is listed in the CV
+# repository's open list (docs/website_todo.md, "Moved from the site's
+# areas.yml"), not here: open items and notes about other people do not belong
+# in a public repository (review of 2026-12-09). An absent project is not
+# evidence it did not happen.
 #
 # Fields:
 #   name     the project as it gets referred to
@@ -37,7 +40,7 @@
 #   built_with which assistants or tools did the building, read from the
 #              repository's commit history rather than from memory
 #   source     "recalled" for an entry with no CV line behind it
-#   todo       what still needs filling in
+#   todo       no longer used here; see the open list named above
 
 areas:
   - id: research
@@ -88,9 +91,6 @@ projects:
     current: true
     areas: [public-health, public-policy]
     role: Analysis, data management, and reporting.
-    todo: >-
-      What the analyses actually are. The CV covers five Center projects in
-      one line, so everything specific to this one is missing.
 
   - name: Community Crops classes evaluation
     where: University of Nebraska Public Policy Center
@@ -104,10 +104,6 @@ projects:
       2025 Evaluation Report: Reach and Impacts of Classes Offered June 2023
       to August 2025.
     note: Has a public evaluation report.
-    todo: >-
-      Whether the work continued past the September 2025 report. The CV lists
-      it under the current NUPPC appointment, which may only mean it was one of
-      that appointment's projects.
 
   - name: Lincoln Food & Recyclable Waste initiative
     where: University of Nebraska Public Policy Center
@@ -198,7 +194,6 @@ projects:
     current: true
     areas: [research, education]
     role: Invited speaker. Session 1 of 2, "Data documentation for Teams", June 2026.
-    todo: Session 2 title, scheduled for November 11, 2026.
 
   # ---- Tools built outside a single project ------------------------------
   # The headline on the AI Engineer Omaha profile says the tools come out of
@@ -220,7 +215,6 @@ projects:
       Claude Code throughout: 37 co-author trailers across 45 commits, naming
       Opus 4.8, Opus 5, Sonnet 4.6, and Fable 5.1. No Copilot, Codex, or
       Gemini commits, and no bot-authored commits at all.
-    todo: Which project's data prompted it.
 
   - name: Table Explorer
     where: Own time
@@ -241,24 +235,6 @@ projects:
       reviewing: 7 commits across 5 pull requests, including the golem package
       structure, composite-key sample data, and namespacing the DT and
       visNetwork calls. One passing mention of Codex, no Gemini anywhere.
-    note: >-
-      The Python and Streamlit port is Eugene Aiken's, and he carried it on as
-      Cartographer at Common Gene Labs. Its README says I originally conceived
-      and designed it, its NOTICE file says "original concept and design", and
-      three of its source files carry "Original concept by" in their headers.
-      I contributed its data privacy guide and local setup
-      instructions. The arrangement runs both ways and only his side of it is
-      currently written down anywhere.
-      Worth stating properly rather than as "(with a Python/Streamlit port)",
-      which says neither whose port it is nor that a lab picked the design up
-      and shipped it. The second half is the part a reader would actually find
-      interesting.
-    todo: >-
-      Which project's data prompted it. The NSWERS warehouse work is the
-      obvious guess and is only a guess.
-      Also: the published descriptions still say "(with a Python/Streamlit
-      port)". The site's copy comes from _data/software_dev.json, which is
-      generated, so that sentence has to change in the export repository.
 
   # ---- Earlier -----------------------------------------------------------
   - name: "Dissertation: Youth Sport Participation and Cognitive Development"
@@ -311,10 +287,6 @@ projects:
     when: 2018 to 2021
     areas: [research, education]
     role: Graduate Research Assistant.
-    todo: >-
-      Which projects beyond the two below. contributions.yml records one paper
-      from these years that acknowledges the office rather than a
-      contribution.
 
   - name: School breakfast project
     where: Nebraska Academy for Methodology, Analytics & Psychometrics
@@ -323,44 +295,24 @@ projects:
     when: 2018 to 2021
     source: recalled
     areas: [education, public-health]
-    todo: >-
-      Everything: what the project was, who it was for, what I did on it, and
-      what came out of it. Areas are a guess from the name, school plus
-      nutrition, and nothing else.
 
   - name: Special education teacher project
     where: Nebraska Academy for Methodology, Analytics & Psychometrics
     when: 2018 to 2021
     source: recalled
     areas: [education]
-    todo: >-
-      Everything: what the project was, who it was for, what I did on it, and
-      what came out of it. Tagged education on the name alone. If the work was
-      measurement or survey design, it is research too.
 
   - name: "Nebraska Extension: 4-H Youth Development"
     where: Institute of Agriculture and Natural Resources
     when: Spring 2018
     areas: [education, public-health]
     role: Graduate Research Assistant.
-    todo: >-
-      Whether this appointment was the WeCook programme, and whether it
-      covered anything else. M. Krehbiel is a co-author on every co-authored
-      WeCook output in `_data/` (presentations.bib and manuscripts.json), and
-      the dates line up, which makes the connection likely rather than
-      established.
 
   - name: "Nebraska Extension: Nutrition Education Program / SNAP-Ed"
     where: Department of Nutrition & Health Sciences
     when: Autumn 2017
     areas: [public-health]
     role: Graduate Research Assistant.
-    todo: >-
-      Which project, and what the work was. Not WeCook, which came later: a
-      guess that it was, from the shared Extension collaborator and the
-      adjacent dates, was wrong. This is the earliest thing on file that is
-      public health by subject rather than by association, and nothing else is
-      known about it.
 
   - name: Neuromuscular Research & Imaging Laboratory
     where: Department of Nutrition & Health Sciences, University of Nebraska-Lincoln
@@ -383,11 +335,6 @@ projects:
     when: 2015 to 2017
     source: recalled
     areas: [research]
-    todo: >-
-      Everything: what was measured, for whom, and what I did. Performance
-      testing on the face of it, which is research by subject; if it fed
-      anything about youth physical activity more broadly it is public-health
-      too.
 
   - name: Institute of Exercise Physiology & Wellness
     where: University of Central Florida
@@ -404,17 +351,9 @@ projects:
     when: 2012 to 2015
     source: recalled
     areas: [research]
-    todo: >-
-      Everything: the squad or club, what the training study tested, and what
-      I did. One of two rugby projects from these years; this is the training
-      one and the entry below is the assessment one, which is as much as is
-      recorded about how they differ.
 
   - name: Rugby player performance assessments
     where: Institute of Exercise Physiology & Wellness, University of Central Florida
     when: 2012 to 2015
     source: recalled
     areas: [research]
-    todo: >-
-      Everything: what was assessed, on whom, and what I did. See the entry
-      above on how the two rugby projects divide.
