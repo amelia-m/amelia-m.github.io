@@ -142,6 +142,13 @@ fun:
   - id: modern-r-workflow
     label: Modern R workflow (ft. Positron and AI)
     url: https://github.com/posit-conf-2026/modern-r-workflow
+  # Scree's own GitHub Pages index, which lists its entries that have a page.
+  # Opened 2026-12-11: answers with the page titled "Scree", listing the car
+  # cost comparer. The source repository is not linked: it was not opened from
+  # here (Amelia, 2026-12-11: one Scree section linking the index, for now).
+  - id: scree
+    label: Scree
+    url: https://amelia-m.github.io/scree/
 
 events:
   - id: wit-summit

@@ -9,6 +9,16 @@ source(file.path(Sys.getenv("QUARTO_PROJECT_DIR", "."), "R", "site.R"))
 
 Things I build outside of research, mostly because I wanted them to exist.
 
+## Scree
+
+*Thoughts, things, tools, and tangents*
+
+Where my side projects live, from one-line ideas to built-out tools, each marked by how far along it is.
+Rabbit holes are curiosity-driven deep dives; tools are built to solve a problem.
+The first with its own page is a car cost comparer, a trial version that works out the total cost of owning or leasing a car in Nebraska and runs in your browser.
+
+`r link("scree", "Open Scree")`{.btn .btn-primary .btn-sm target="_blank" rel="noopener"}
+
 ## LSPC Weather
 
 *React, TypeScript, and Vite*
