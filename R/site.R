@@ -42,18 +42,43 @@ site_root <- function() {
 
 site_path <- function(...) file.path(site_root(), ...)
 
+# Every file in _data/ is an array of records, read as a data frame. An empty
+# array (a section exported with no rows) comes back from jsonlite as list(),
+# which made every `seq_len(nrow(d))` loop fail with an error naming no file;
+# it is a zero-row data frame here instead. Anything else that is not a table
+# stops with the file's name (review of 2026-12-09).
 cv_data <- function(name) {
-  jsonlite::read_json(site_path("_data", paste0(name, ".json")), simplifyVector = TRUE)
+  path <- site_path("_data", paste0(name, ".json"))
+  d <- jsonlite::read_json(path, simplifyVector = TRUE)
+  if (is.list(d) && !is.data.frame(d) && length(d) == 0) return(data.frame())
+  if (!is.data.frame(d)) {
+    stop("cv_data(): ", path, " is not an array of records", call. = FALSE)
+  }
+  d
 }
 
 # The contracts of row i of cv_data("positions"): contract work done under that
 # position (the cv repo's position_contracts), as a data frame with
 # organization, dates, current and description. Zero rows when the position
 # has none, or when the data predates the `contracts` field (exports before
-# 2026-11-24), so pages render the same either way.
+# 2026-11-24), so pages render the same either way. A contract missing its
+# organization, dates or description stops the render, naming the position:
+# the pages build each bullet from all three, and a missing one made the
+# bullet vanish or end in an empty lead-in (review of 2026-12-09). A missing
+# `current` is worked out from the dates, by the same rule as positions.
 position_contracts <- function(pos, i) {
   k <- if ("contracts" %in% names(pos)) pos$contracts[[i]]
-  if (is.data.frame(k)) k else data.frame()
+  if (!is.data.frame(k) || nrow(k) == 0) return(data.frame())
+  for (f in c("organization", "dates", "description")) {
+    v <- if (f %in% names(k)) k[[f]] else rep(NA, nrow(k))
+    if (any(is.na(v) | !nzchar(trimws(as.character(v))))) {
+      stop("positions.json: a contract under \"", pos$title[i], "\" has no ", f, call. = FALSE)
+    }
+  }
+  if (!"current" %in% names(k)) k$current <- NA
+  guess <- grepl("(?i)(–|-|\\bto)\\s*present\\s*$", k$dates, perl = TRUE)
+  k$current <- ifelse(is.na(k$current), guess, k$current %in% TRUE)
+  k
 }
 
 `%||%` <- function(a, b) if (is.null(a) || length(a) == 0 || identical(a, "")) b else a
