@@ -221,6 +221,7 @@ events:
       Networking Session, a Carpentries community discussion session,
       Tuesday, November 24, 2026, 9am Central, online.
     date: 2026-11-24
+    attended: false
     more:
       - id: carpentries-sessions
         label: Register here to join
@@ -242,6 +243,7 @@ events:
         label: Lincoln.Code
   - id: carpentries-midwest
     date: 2026-12-02
+    attended: false
     when: Wednesday, December 2, 2026
     where: online
     note: The monthly call, back on its usual first Wednesday.

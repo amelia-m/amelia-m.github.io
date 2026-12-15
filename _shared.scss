@@ -69,12 +69,13 @@ body { background-color: transparent; }
 // and hide its label. Side padding is not set here: the rules for the
 // expanded bar and the open menu set it for every icon, and a padding rule
 // this specific would override them for this one item only. The icon keeps
-// its aria-label for screen readers. Everything on the right is meant to be
-// an icon, so a text item added there later would lose its label too.
+// its aria-label for screen readers. Only the contact link's label is hidden:
+// the ORCID item is also not .compact, and its icon sits inside its label
+// (2026-12-15).
 .navbar-nav.ms-auto .nav-item:not(.compact) {
   padding-top: 0;
   .nav-link { font-size: 1.1rem; }
-  .menu-text { display: none; }
+  .nav-link[href$="contact.html"] .menu-text { display: none; }
 }
 
 // Quarto puts the search box and the colour toggle after the menu from 992px
