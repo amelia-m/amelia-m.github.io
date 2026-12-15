@@ -31,7 +31,7 @@
     "name": "Table Explorer",
     "when": "Ongoing",
     "role": "Author & maintainer, R / Shiny",
-    "description": "Interactive tool for discovering and visualizing primary/foreign-key relationships across tabular data: multi-signal key inference with confidence scoring, interactive entity-relationship diagrams, and exportable reports across many file and database formats (with a Python/Streamlit port).",
+    "description": "Interactive tool for discovering and visualizing primary/foreign-key relationships across tabular data: multi-signal key inference with confidence scoring, interactive entity-relationship diagrams, and exportable reports across many file and database formats. Eugene Aiken contributed a Python and Streamlit port, which he carried on in early 2026 as Cartographer at Common Gene Labs, crediting the original concept and design. I contributed its data privacy guide and setup instructions.",
     "availability": "Open source: github.com/amelia-m/table-explorer"
   }
 ]
