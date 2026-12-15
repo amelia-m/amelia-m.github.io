@@ -227,14 +227,19 @@ events:
         upcoming_only: true
   # Read off Amelia's screenshot of the event (marked Going), 2026-11-19, and
   # her calendar entry for it, which has the speaker and a Meetup short link.
-  # No link here: the short link does not resolve from the build environment,
-  # and the full Meetup URL has not been given. The screenshot gives only the
-  # street address, so no city is named.
+  # Host (Lincoln.Code), city and end time as proposed to Amelia on 2026-12-07
+  # and accepted ("Attended: update it all"); attended (again 2026-12-15).
+  # The event's own Meetup URL has not been given, so the link is the group's
+  # page. The venue is not named: the screenshot gives only the street address.
   - text: >-
       Beyond Vibe Coding: Structured AI-Driven Development with HVE Core,
-      Tuesday, November 24, 2026, 6pm Central, 2000 Q St. Vaibhav Gujral on
-      bringing structure to AI-assisted development with HVE Core.
+      Tuesday, November 24, 2026, 6 to 8pm Central, Lincoln, NE. Vaibhav
+      Gujral on bringing structure to AI-assisted development with HVE Core.
     date: 2026-11-24
+    attended: true
+    more:
+      - id: lincoln-code
+        label: Lincoln.Code
   - id: carpentries-midwest
     date: 2026-12-02
     when: Wednesday, December 2, 2026
