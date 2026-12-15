@@ -22,5 +22,15 @@ images/headshot-2.jpg
 # university contact details (Amelia, 2026-11-20: "ignore them").
 /images/unl/
 
-# Agent scratch files: drafts, check scripts, link reports. Never published.
-/_scratch/
+# Never committed: this repository is public, and a cloud checkout has no
+# commit or push hooks to catch these (review of 2026-12-09).
+# Scratch and draft work, and personal notes (Amelia's rules: _scratch/,
+# *.local.md).
+_scratch/
+*.local.md
+# Local settings and credentials.
+.Renviron
+.Renviron.local
+.env
+.env.*
+.claude/settings.local.json
