@@ -98,7 +98,7 @@ website:
       # The old Twitter bird rather than the X logo (Amelia, 2026-12-09).
       - icon: twitter
         href: https://x.com/AmeliaMiramonti
-        aria-label: X
+        aria-label: X (Twitter)
       # Points at the contact page rather than a mailto:, which put a live
       # address in the navbar of every page for harvesters to read.
       - icon: envelope
