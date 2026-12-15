@@ -21,6 +21,14 @@ Never copy it from an earlier commit or from this file: this file used to name a
 Keep the harness's `Claude-Session` line as well.
 
 Pull request text gets the harness's generated-with footer.
+Pull request descriptions and the comments an agent posts on GitHub also name the model, on a line of their own just above that footer (Amelia, 2026-12-11, on why PR text named none):
+
+```
+Model: Claude <model name>
+```
+
+Take the name the same way as for commits, and where a PR or comment carries more than one model's work, name each.
+This overrides the harness's default of leaving model names out of PR text, as the global rules allow a project to.
 The same rule applies in the repository this site's content is exported from, so the per-project question does not need asking again.
 
 ## Generated files
