@@ -7,6 +7,7 @@ title: "Research interests"
 **Measurement & psychometrics.**
 How well we measure things drives everything downstream.
 I work on scale scoring and missing-data decisions (person-mean imputation, prorated scale scores, completeness thresholds), measurement invariance, and structural equation and item response models.
+I also build tools for presenting models clearly, such as [mplusplus](https://github.com/amelia-m/mplusplus), which turns Mplus model output into path diagrams that are easier to rearrange, restyle, and export for publication.
 
 **Applied evaluation & public policy research.**
 At the NEAR Center and the Public Policy Center, I support program evaluation and policy research for state agencies and community partners, from study design and survey methods through analysis and reporting.
