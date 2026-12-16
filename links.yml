@@ -33,6 +33,8 @@ code:
   - id: gitlab-unl
     label: UNL GitLab
     url: https://git.unl.edu/amiramonti
+  # As Amelia gave it on 2026-12-16; not opened from the build environment,
+  # which cannot reach profile.codersrank.io.
   - id: codersrank
     label: CodersRank
     url: https://profile.codersrank.io/user/amelia-m/
