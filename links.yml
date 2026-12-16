@@ -33,6 +33,9 @@ code:
   - id: gitlab-unl
     label: UNL GitLab
     url: https://git.unl.edu/amiramonti
+  - id: codersrank
+    label: CodersRank
+    url: https://profile.codersrank.io/user/amelia-m/
 
 scholarly:
   # Named for what they are, so they read apart in the contact page's list;
