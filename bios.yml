@@ -236,3 +236,11 @@ places:
     note: >-
       Employment history. The profile's own links field still carries the old
       https://osf.io/zk8rv/, which is now a dead page.
+
+  - id: codersrank
+    label: CodersRank
+    url: https://profile.codersrank.io/user/amelia-m/
+    note: >-
+      Created 2026-12-16. The Intro field was empty when the profile was made.
+      Linked to the GitHub account. URL as Amelia gave it; not opened from the
+      build environment, which cannot reach profile.codersrank.io.

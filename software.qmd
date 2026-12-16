@@ -61,4 +61,4 @@ d <- cv_data("software")
 for (i in seq_len(nrow(d))) cat("- **", md(d$category[i]), ":** ", md(d$tools[i]), "\n", sep = "")
 ```
 
-More code: `r link_line("code")`
+Developer profiles: `r link_line("code")`
