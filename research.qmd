@@ -2,13 +2,12 @@
 title: "Research interests"
 ---
 
+## Current
+
 **Measurement & psychometrics.**
 How well we measure things drives everything downstream.
 I work on scale scoring and missing-data decisions (person-mean imputation, prorated scale scores, completeness thresholds), measurement invariance, and structural equation and item response models.
-
-**Privacy-preserving synthetic data.**
-With NSWERS, through October 2026, I generated synthetic versions of large, longitudinal administrative datasets and evaluated how faithfully they reproduce the original data (tidysynthesis, syntheval).
-The goal is analysis that does not expose individuals: as much a question of what can safely be released as of how well the synthesis works.
+I also build tools for presenting models clearly, such as [mplusplus](https://github.com/amelia-m/mplusplus), which turns Mplus model output into path diagrams that are easier to rearrange, restyle, and export for publication.
 
 **Applied evaluation & public policy research.**
 At the NEAR Center and the Public Policy Center, I support program evaluation and policy research for state agencies and community partners, from study design and survey methods through analysis and reporting.
@@ -16,6 +15,12 @@ At the NEAR Center and the Public Policy Center, I support program evaluation an
 **Research data infrastructure.**
 Documentation, variable lineage, and reproducible pipelines: the tooling that lets teams trust and reuse their data.
 This is where my [software](software.qmd) comes from.
+
+## Former
+
+**Privacy-preserving synthetic data.**
+With NSWERS, through October 2026, I generated synthetic versions of large, longitudinal administrative datasets and evaluated how faithfully they reproduce the original data (tidysynthesis, syntheval).
+The goal is analysis that does not expose individuals: as much a question of what can safely be released as of how well the synthesis works.
 
 **Youth physical activity & exercise physiology.**
 [My [dissertation](dissertation.qmd) examined youth sport participation and cognitive development, and the need for better measurement. ]{.content-hidden}Earlier work covered neuromuscular fatigue, high-intensity interval training, and physical performance testing.
