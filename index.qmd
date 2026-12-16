@@ -60,12 +60,11 @@ cat(home_callout())
 Hi, I'm Amelia!
 I'm a postdoctoral associate and adjunct instructor at the University of Nebraska–Lincoln.
 I work in the Nebraska Evaluation and Research (NEAR) Center, a statistics and data consulting center, and partner with the University of Nebraska Public Policy Center (NUPPC).
-Until October 2026 I worked with the Nebraska Statewide Workforce and Educational Reporting System (NSWERS), Nebraska's statewide longitudinal data system.
 I also teach data management and survey methods to graduate students.
 
 My training spans several fields.
 I started in sport and exercise science, with a BSc and an MSc from the University of Central Florida; my master's thesis examined how high-intensity interval training and HMB supplementation affect neuromuscular fatigue.
-At UNL I earned a second master's, an MA in Quantitative, Qualitative, and Psychometric Methods, and then an interdisciplinary PhD (2025) that paired those methods with exercise physiology and nutrition.
+At UNL I earned a second master's, an MA in Educational Psychology (Quantitative, Qualitative, and Psychometric Methods), and then an interdisciplinary PhD (2025) that paired those methods with exercise physiology and nutrition.
 My dissertation looked at youth sport participation and cognitive development, and at the better measurement needed to study them.
 
 That range shows up in the work I've contributed to.

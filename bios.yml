@@ -25,16 +25,13 @@ places:
     label: Website, home page
     url: https://amelia-m.github.io/
     file: index.qmd
-    updated: 2026-11-23
+    updated: 2026-12-16
     text: >-
       Hi, I'm Amelia! I'm a postdoctoral associate and adjunct instructor at
       the University of Nebraska–Lincoln. I work in the Nebraska Evaluation
       and Research (NEAR) Center, a statistics and data consulting center, and
-      partner with the University of Nebraska Public Policy Center (NUPPC).
-      Until October 2026 I worked with the Nebraska Statewide Workforce and
-      Educational Reporting System (NSWERS), Nebraska's statewide longitudinal
-      data system. I also teach
-      data management and survey methods to graduate students.
+      partner with the University of Nebraska Public Policy Center (NUPPC). I
+      also teach data management and survey methods to graduate students.
     note: >-
       The long first-person version. The others are shortened from this one, so
       change it first.
@@ -43,20 +40,18 @@ places:
     label: Website, contact page
     url: https://amelia-m.github.io/contact.html
     file: contact.qmd
-    updated: 2026-11-23
+    updated: 2026-12-16
     text: >-
       Amelia Miramonti, PhD, is a postdoctoral associate at the Nebraska
       Evaluation and Research (NEAR) Center and an adjunct instructor in the
       Department of Educational Psychology at the University of
       Nebraska–Lincoln. She also supports applied research for Nebraska state
       agencies and communities with the University of Nebraska Public Policy
-      Center, and until October 2026 developed privacy-preserving synthetic datasets from
-      administrative records with the Nebraska Statewide Workforce and
-      Educational Reporting System (NSWERS). She holds an interdisciplinary PhD
+      Center. She holds an interdisciplinary PhD
       from the University of Nebraska–Lincoln (2025) that combined
       quantitative, qualitative, and psychometric methods with exercise
-      physiology and nutrition, an MA in Quantitative, Qualitative, and
-      Psychometric Methods from the same institution, and a BSc and MSc in
+      physiology and nutrition, an MA in Educational Psychology (Quantitative,
+      Qualitative, and Psychometric Methods) from the same institution, and a BSc and MSc in
       sport and exercise science from the University of Central Florida. Her
       more than 30 peer-reviewed articles range from neuromuscular physiology,
       strength and conditioning, and sports nutrition to child nutrition and
