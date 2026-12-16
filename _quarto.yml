@@ -85,13 +85,20 @@ website:
       - icon: linkedin
         href: https://www.linkedin.com/in/amelia-miramonti/
         aria-label: LinkedIn
+      # Bootstrap Icons has no ORCID glyph, so this one comes from the
+      # academicons extension's shortcode, as on the home page's buttons; using
+      # it here also loads the extension's stylesheet on every page. Quarto
+      # drops aria-label from a text item, so the link's name for screen
+      # readers comes from the icon's own label (Amelia, 2026-12-15).
+      - text: '{{< ai orcid label="ORCID" title="ORCID" >}}'
+        href: https://orcid.org/0000-0002-0277-4064
       - icon: bluesky
         href: https://bsky.app/profile/ameliamiramonti.bsky.social
         aria-label: Bluesky
       # The old Twitter bird rather than the X logo (Amelia, 2026-12-09).
       - icon: twitter
         href: https://x.com/AmeliaMiramonti
-        aria-label: X
+        aria-label: X (Twitter)
       # Points at the contact page rather than a mailto:, which put a live
       # address in the navbar of every page for harvesters to read.
       - icon: envelope

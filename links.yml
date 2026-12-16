@@ -83,7 +83,7 @@ social:
     url: https://bsky.app/profile/ameliamiramonti.bsky.social
     icon: bluesky
   - id: x
-    label: X
+    label: X (Twitter)
     url: https://x.com/AmeliaMiramonti
     icon: twitter
 
